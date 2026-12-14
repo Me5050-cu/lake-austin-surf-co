@@ -1,8 +1,12 @@
 {
   const btn = document.getElementById('menu'), nav = document.getElementById('nav');
-  if (btn && nav) btn.addEventListener('click', () => {
-    const open = nav.classList.toggle('open'); btn.setAttribute('aria-expanded', open);
-  });
+  const setOpen = (open, refocus) => { nav.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); if (!open && refocus) btn.focus(); };
+  if (btn && nav) {
+    btn.addEventListener('click', () => setOpen(!nav.classList.contains('open')));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) setOpen(false, true); });
+    document.addEventListener('click', e => { if (nav.classList.contains('open') && !btn.parentElement.contains(e.target)) setOpen(false); });
+    btn.parentElement.addEventListener('focusout', e => { if (nav.classList.contains('open') && !btn.parentElement.contains(e.relatedTarget)) setOpen(false); });
+  }
 
   // Booking request: no booking system is connected yet, so the form writes the request
   // out as a message the guest can copy or email.
@@ -12,14 +16,19 @@
     const rate = Number(form.dataset.rate || 200);
     const showEst = () => { if (est) est.textContent = '$' + (rate * Number(hrs.value || 3)).toLocaleString('en-US'); };
     hrs && hrs.addEventListener('input', showEst); showEst();
+    const date = document.getElementById('f-date'); if (date) { const t = new Date(); date.min = `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`; }
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
     form.addEventListener('submit', e => {
       e.preventDefault();
       const d = Object.fromEntries(new FormData(form));
-      const text = `Booking request — Lake Austin Surf Co.\n\nName: ${d.name}\nEmail: ${d.email}\nPhone: ${d.phone || '—'}\nDate: ${d.date}\nPreferred start: ${d.time}\nHours: ${d.hours}\nGuests: ${d.guests}\nExperience: ${d.level}\nNotes: ${d.notes || '—'}`;
+      const text = `Booking request — Lake Austin Surf Co.\n\nName: ${d.name}\nEmail: ${d.email}\nPhone: ${d.phone || '—'}\nDate: ${d.date}\nPreferred time: ${d.time}\nHours: ${d.hours}\nGuests: ${d.guests}\nExperience: ${d.level}\nNotes: ${d.notes || '—'}`;
       out.textContent = text; out.style.display = 'block';
-      const copy = document.getElementById('book-copy'); copy.hidden = false;
+      document.getElementById('book-status').textContent = 'Your request is ready below. Email it or copy it.';
+      document.getElementById('book-actions').hidden = false;
+      const mail = document.getElementById('book-mail'); mail.href = mail.href.split('?')[0] + '?subject=' + encodeURIComponent('Charter request: ' + d.date) + '&body=' + encodeURIComponent(text);
+      const copy = document.getElementById('book-copy'); copy.textContent = 'Copy request';
       copy.onclick = async () => { try { await navigator.clipboard.writeText(text); copy.textContent = 'Copied'; } catch { copy.textContent = 'Select the text above to copy'; } };
-      out.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      out.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' }); out.focus({ preventScroll: true });
     });
   }
 }
