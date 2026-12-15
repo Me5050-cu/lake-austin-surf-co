@@ -8,10 +8,17 @@
     btn.parentElement.addEventListener('focusout', e => { if (nav.classList.contains('open') && !btn.parentElement.contains(e.relatedTarget)) setOpen(false); });
   }
 
-  // Booking request: no booking system is connected yet, so the form writes the request
-  // out as a message the guest can copy or email.
+  // Booking request form: writes the request out as a message the guest can copy or email.
+  // It is the whole book page when online booking is off, and the fallback inside
+  // #book-fallback when it is on (book.js reveals it if the booking API is closed or down).
+  // Nothing is sent to any server.
+  window.lascInitRequestForm = initRequestForm;
+  initRequestForm();
+}
+function initRequestForm() {
   const form = document.getElementById('book-form'), out = document.getElementById('book-out');
-  if (form && out) {
+  if (form && out && !form.dataset.ready) {
+    form.dataset.ready = '1';
     const hrs = document.getElementById('f-hours'), est = document.getElementById('f-est');
     const rate = Number(form.dataset.rate || 200);
     const showEst = () => { if (est) est.textContent = '$' + (rate * Number(hrs.value || 3)).toLocaleString('en-US'); };

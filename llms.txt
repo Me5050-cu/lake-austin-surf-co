@@ -8,7 +8,7 @@ Lake Austin Surf Co. runs private, captained wake surf charters and lessons on L
 - Price: $200–$250 per hour with a 3-hour minimum ($600–$750 for a 3-hour trip, about $100–$125 per person with 6 guests), before gratuity and any park or ramp fees.
 - Included: captain, coaching for first-timers, wake surf boards, ropes and USCG-approved life jackets.
 - Season: mainly summer.
-- Booking: request a date at https://me5050-cu.github.io/lake-austin-surf-co/book.html.
+- Booking: booking requests are not open yet.
 
 ## Pages
 - [Home](https://me5050-cu.github.io/lake-austin-surf-co/): Private, captained wake surf charters and beginner lessons on Lake Austin aboard a 2025 Centurion Nv233. Up to 6 guests, from $200/hr, 3-hour minimum.
@@ -18,6 +18,7 @@ Lake Austin Surf Co. runs private, captained wake surf charters and lessons on L
 - [Lake Austin guide](https://me5050-cu.github.io/lake-austin-surf-co/lake-austin-guide.html): A local guide to wake surfing on Lake Austin: lake facts, no-wake zones, holiday rules, Texas boating safety, quiet times, and how it compares with Lake Travis.
 - [FAQ](https://me5050-cu.github.io/lake-austin-surf-co/faq.html): Answers on price, group size, kids and life jackets, boater cards, no-wake zones, holiday rules and Lake Austin versus Lake Travis for wake surfing in Austin.
 - [Request a date](https://me5050-cu.github.io/lake-austin-surf-co/book.html): Request a private, captained wake surf charter on Lake Austin. Pick a date, start time, hours and group size of up to 6 guests.
+- [Privacy](https://me5050-cu.github.io/lake-austin-surf-co/privacy.html): What Lake Austin Surf Co. collects on this website: nothing you type is sent to a server, and the site sets no cookies and runs no analytics.
 
 ## Frequently asked questions
 - **How much does a private wake surf charter on Lake Austin cost?** Lake Austin Surf Co. charters are $200 to $250 an hour with a 3-hour minimum, so a 3-hour trip costs $600 to $750 for the boat, captain, coaching and gear, before gratuity and any park or ramp fees.
