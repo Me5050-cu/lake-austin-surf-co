@@ -11,14 +11,14 @@ Lake Austin Surf Co. runs private, captained wake surf charters and lessons on L
 - Booking: booking requests are not open yet.
 
 ## Pages
-- [Home](https://me5050-cu.github.io/lake-austin-surf-co/): Private, captained wake surf charters and beginner lessons on Lake Austin aboard a 2025 Centurion Nv233. Up to 6 guests, from $200/hr, 3-hour minimum.
-- [Charters](https://me5050-cu.github.io/lake-austin-surf-co/charters.html): Pricing for private, captained Lake Austin wake surf charters: $200–$250 an hour, 3-hour minimum, up to 6 guests. See the trip total and per-person cost.
-- [Lessons](https://me5050-cu.github.io/lake-austin-surf-co/lessons.html): Learn to wake surf on Lake Austin with a captain who coaches every run. First-timers, kids and families welcome. Boards and life jackets included.
-- [Plan your trip](https://me5050-cu.github.io/lake-austin-surf-co/plan-your-trip.html): What to wear and bring for a Lake Austin wake surf charter, when to go, how the day runs, and what your booking confirmation includes.
-- [Lake Austin guide](https://me5050-cu.github.io/lake-austin-surf-co/lake-austin-guide.html): A local guide to wake surfing on Lake Austin: lake facts, no-wake zones, holiday rules, Texas boating safety, quiet times, and how it compares with Lake Travis.
-- [FAQ](https://me5050-cu.github.io/lake-austin-surf-co/faq.html): Answers on price, group size, kids and life jackets, boater cards, no-wake zones, holiday rules and Lake Austin versus Lake Travis for wake surfing in Austin.
-- [Request a date](https://me5050-cu.github.io/lake-austin-surf-co/book.html): Request a private, captained wake surf charter on Lake Austin. Pick a date, start time, hours and group size of up to 6 guests.
-- [Privacy](https://me5050-cu.github.io/lake-austin-surf-co/privacy.html): What Lake Austin Surf Co. collects on this website: nothing you type is sent to a server, and the site sets no cookies and runs no analytics.
+- [Home](https://lakeaustinsurfco.com/): Private, captained wake surf charters and beginner lessons on Lake Austin aboard a 2025 Centurion Nv233. Up to 6 guests, from $200/hr, 3-hour minimum.
+- [Charters](https://lakeaustinsurfco.com/charters.html): Pricing for private, captained Lake Austin wake surf charters: $200–$250 an hour, 3-hour minimum, up to 6 guests. See the trip total and per-person cost.
+- [Lessons](https://lakeaustinsurfco.com/lessons.html): Learn to wake surf on Lake Austin with a captain who coaches every run. First-timers, kids and families welcome. Boards and life jackets included.
+- [Plan your trip](https://lakeaustinsurfco.com/plan-your-trip.html): What to wear and bring for a Lake Austin wake surf charter, when to go, how the day runs, and what your booking confirmation includes.
+- [Lake Austin guide](https://lakeaustinsurfco.com/lake-austin-guide.html): A local guide to wake surfing on Lake Austin: lake facts, no-wake zones, holiday rules, Texas boating safety, quiet times, and how it compares with Lake Travis.
+- [FAQ](https://lakeaustinsurfco.com/faq.html): Answers on price, group size, kids and life jackets, boater cards, no-wake zones, holiday rules and Lake Austin versus Lake Travis for wake surfing in Austin.
+- [Request a date](https://lakeaustinsurfco.com/book.html): Request a private, captained wake surf charter on Lake Austin. Pick a date, start time, hours and group size of up to 6 guests.
+- [Privacy](https://lakeaustinsurfco.com/privacy.html): What Lake Austin Surf Co. collects on this website: nothing you type is sent to a server, and the site sets no cookies and runs no analytics.
 
 ## Frequently asked questions
 - **How much does a private wake surf charter on Lake Austin cost?** Lake Austin Surf Co. charters are $200 to $250 an hour with a 3-hour minimum, so a 3-hour trip costs $600 to $750 for the boat, captain, coaching and gear, before gratuity and any park or ramp fees.
