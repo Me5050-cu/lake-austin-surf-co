@@ -8,6 +8,20 @@
     btn.parentElement.addEventListener('focusout', e => { if (nav.classList.contains('open') && !btn.parentElement.contains(e.relatedTarget)) setOpen(false); });
   }
 
+  // Phone call-to-action bar (#mbar; CSS shows it on narrow screens only). It slides in once the first
+  // section (the hero) has scrolled away, and steps aside while a text field has focus, so it never
+  // covers what the on-screen keyboard leaves visible.
+  const bar = document.getElementById('mbar'), first = document.querySelector('main > section');
+  if (bar && first && 'IntersectionObserver' in window) {
+    let past = false, typing = false;
+    const show = () => bar.classList.toggle('on', past && !typing);
+    const field = el => !!el && el.matches && el.matches('input:not([type=radio]):not([type=checkbox]):not([type=button]):not([type=submit]), select, textarea, [contenteditable]');
+    new IntersectionObserver(([e]) => { past = !e.isIntersecting && e.boundingClientRect.top < 0; show(); }).observe(first);
+    document.addEventListener('focusin', e => { if (field(e.target)) { typing = true; show(); } });
+    document.addEventListener('focusout', () => setTimeout(() => { typing = field(document.activeElement); show(); }, 0));
+    bar.hidden = false;
+  }
+
   // Booking request form: writes the request out as a message the guest can copy or email.
   // It is the whole book page when online booking is off, and the fallback inside
   // #book-fallback when it is on (book.js reveals it if the booking API is closed or down).
